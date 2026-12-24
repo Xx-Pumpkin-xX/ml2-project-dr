@@ -1,0 +1,18 @@
+{
+ "measured_vn": "2026-12-24 08:37",
+ "gpu": "NVIDIA GB10",
+ "cpu_count": 20,
+ "cpu": "aarch64",
+ "python": "3.12.3",
+ "sklearn": "1.9.0",
+ "numpy": "2.5.2",
+ "opencv": "4.13.0",
+ "image_timings": {
+  "preprocess_ms": 138.84,
+  "n_images_timed": 200,
+  "handcrafted_ms": 65.96
+ },
+ "deep_cost_measured_vn": "2026-12-20 10:04",
+ "warm": 20,
+ "repeats": 3
+}

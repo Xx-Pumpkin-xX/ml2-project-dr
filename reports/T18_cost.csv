@@ -1,0 +1,6 @@
+method,features,needs_gpu,selected,best_val_rmse,n_configs,tuning_s,refit_s,predict_batch_ms,predict_one_ms,feature_ms,preprocess_ms,train_total_h,infer_ms_per_image
+svm,B7 Stage-1 frozen (GPU),True,"{""C"": 10, ""epsilon"": 0.1}",0.5386,8.0,55.2,7.05,3.7388,3.85,183.68,138.84,0.176,326.4
+rf,B7 Stage-1 frozen (GPU),True,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1}",0.5334,9.0,46.7,1.13,0.1124,61.62,183.68,138.84,0.172,384.1
+svm_hc,hand-crafted (CPU),False,"{""C"": 10, ""epsilon"": 0.1}",0.7986,8.0,2.3,0.23,0.0536,0.09,65.96,138.84,0.058,204.9
+rf_hc,hand-crafted (CPU),False,"{""max_features"": 0.3, ""min_samples_leaf"": 1}",0.7911,9.0,5.5,0.58,0.101,63.27,65.96,138.84,0.059,268.1
+b7_finetune,B7 + CBAM fine-tuned end to end (GPU),True,,,,,,,,188.5,138.84,7.14,327.3
