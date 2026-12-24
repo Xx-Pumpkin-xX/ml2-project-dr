@@ -1,0 +1,45 @@
+{
+  "opened_at_vn": "2026-12-24 10:17",
+  "opened_at_utc": "2026-12-24T03:17:15Z",
+  "protocol_sha256": "f906c16522a4053d24f0e3940ac004921e34a02ac128a9766ba84a096cc3ed05",
+  "protocol_files_sha256": {
+    "classical/handcrafted.py": "aa29cff02783a30f7d1121224bd837639fbf01a743e648eba81d521775438e57",
+    "classical/run.py": "260922a8bfb310b27d21d94d69737903b4d281e6d1ee57445f68d6d85cbc5066",
+    "common/io.py": "809f9b1ffbfbb48f10fe56b71950b3221b748a495e7cd121e04a09635b228e58",
+    "common/preprocess.py": "eafe539be2be45abb03922b48361dc72998182d04c4232e0aaa7c3c15e282bdc",
+    "eval/bootstrap.py": "1532c6c26855fc58dbed2e7a31c871c6c8a3a6606c5a9f10f85bd35c1da48572",
+    "eval/check_preds.py": "b924fc4d6583925796250a7eb6c0a1868151fb2e360ff241b07d20df4680f8fa",
+    "eval/final_table.py": "e492e4986806d16322cda0bcaa224cfeb04c8fc7510e6a3fdbe7515e6f8cd684",
+    "eval/gate.py": "d5c1308f69fffd358ceeeb8c7a35dff7ec8f16b51f71f781d437fd3bb546ca77",
+    "eval/metrics.py": "2d01f30cda2a956de1fac540004c32cddb8173031037ed21d568797959dc3ec9",
+    "eval/thresholds.py": "b8c81851b88feea27ffed7e3848d9492f9bf32c1d74a12a9d9ded5e4ddca3a93",
+    "gate/open_gate.py": "98ec5ffeafe4351bd1ce660ba2b45af851df6804102af6d6c8a517324b3bb663",
+    "gate/protocol.json": "b671e745dfbed1cfe5ec85b89e493bc941e690a56711f0619aecb287993d6e58",
+    "splits/split_ids.csv": "4ee2cbe9549326beedf3c2940e8a95f4be161277287d012c28064939f3b47270"
+  },
+  "preds_sha256": {
+    "preds/svm.csv": "8f225ae736470c38ff9059204fda2636baefb64b8641e2770a2f82ab00842cdb",
+    "preds/rf.csv": "27ce5f923fb8b298a88191d4a59cb36cae01bac58f8f176221b99d8277e69e5a",
+    "preds/b7_finetune.csv": "07a3e334a8b8f9caf6252303fdb30ed45f94ca783cfcabc3f2dfbeb0621b97cc",
+    "preds/svm_hc.csv": "482b6f2efbc07e14e30b62531bbcb871a60f3003d437a2c83d19836c9c193ac0",
+    "preds/rf_hc.csv": "d8a9329cf28f9a9efd626945064cd296fb573af36aa42444520916d0bb2536ac"
+  },
+  "thresholds_sha256": {
+    "preds/svm.thresholds.json": "f1586d1974fc0c840019a380fceb5b0f636a6ada4d22d0431df8fab3041b3a61",
+    "preds/rf.thresholds.json": "835de0d3b318c18b775f57aac58ee4a2de594790a4e55b24e6ac1ca4304bc45b",
+    "preds/b7_finetune.thresholds.json": "538c73e8c8ed8049e2f51195edc4f4dabdb9ee49daf3c68e7a0f19cbd62bf55f",
+    "preds/svm_hc.thresholds.json": "a9e5d69d90b7e76119f6cefbb5d47c09509c09ffb49cdaf50c5bb4560444afa1",
+    "preds/rf_hc.thresholds.json": "1290969368ce5bdf653bb93228f9e668387adef3ebe8d9cb100b2335d13a7a5a"
+  },
+  "all_ids_sha256": "b07fa2e8c6a63494f2d3d1247eac4ec4a7aa7d4244bb8f932bc10f847c9c7248",
+  "git_head": "72be5d887e34ee94e7d52aa11a4b0b054df890f8",
+  "methods": {
+    "svm": "preds/svm.csv",
+    "rf": "preds/rf.csv",
+    "b7_finetune": "preds/b7_finetune.csv"
+  },
+  "extension_methods": {
+    "svm_hc": "preds/svm_hc.csv",
+    "rf_hc": "preds/rf_hc.csv"
+  }
+}
