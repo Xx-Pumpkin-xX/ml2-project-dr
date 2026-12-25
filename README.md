@@ -27,17 +27,20 @@ All three use the same split, the same preprocessing, a regression score cut int
 
 Rule of thumb: anything with labels, images, features, predictions or weights stays off GitHub. Server paths go in the untracked `local_paths.json`, never in tracked files.
 
-## Status (20/12/2026)
+## Status (25/12/2026)
 
 | Task | State | Output |
 |---|---|---|
 | T-03/T-04 split | done | `splits/split_ids.csv`: train 2,565 / val 549 / test 548, grouped by near-duplicates |
 | T-05 statistics | done | `stats/tables/`, figures on the server |
-| T-07 evaluation, T-13/T-16/T-17 gate tools | done, gate **not opened** | `eval/`, `gate/`, `review/`, 122 tests |
-| T-09 features | done (review: Phong) | `features/cnn_eyepacs.npy` on Kaggle; metadata in `reports/T09_cnn_eyepacs_meta.json` |
-| T-08 B7 fine-tune | done (review: Phong) | val QWK 0.918; `preds/b7_finetune.csv` on Kaggle; `reports/B_deep_results.md` |
-| T-10–T-12 SVM, RF | to do (group 2) | `preds/svm.csv`, `preds/rf.csv` |
-| T-13 review → T-16 gate → T-17 final table | waiting for SVM and RF | `results/final/` |
+| T-07 evaluation library | done | `eval/`, 125 tests |
+| T-08 B7 fine-tune, T-09 CNN features | done | `preds/b7_finetune.csv`, `features/cnn_eyepacs.npy` on Kaggle; `reports/B_deep_results.md` |
+| T-10–T-12 runner, SVM, RF | done | `preds/svm.csv`, `preds/rf.csv` on Kaggle |
+| T-29–T-31 hand-crafted extension | done | `features/handcrafted.npy`, `preds/svm_hc.csv`, `preds/rf_hc.csv` on Kaggle |
+| T-13–T-15 review | done | `reports/T13_T15_review.md` |
+| T-16 gate | **opened 24/12/2026 10:17** at commit 72be5d8 | `gate/OPENED.json` |
+| T-17 final tables | done | `results/final/` |
+| T-18 cost | done | `reports/T18_cost.md` |
 
 The deep-learning code is in [`deep/`](deep/README.md) (runs on the DGX only).
 
